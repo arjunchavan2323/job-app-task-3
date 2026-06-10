@@ -85,7 +85,9 @@
           
          <div class="form-group">
             <label for="ResumeURL">ResumeURL</label>
-            <input type="text" pattern="^[a-zA-Z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$" placeholder="http://localhost:52877/"
+            <input type="text"   pattern="https?:\/\/(www\.)?[a-zA-Z0-9\-\.]+\.[a-zA-Z]{2,}(\/\S*)?"
+
+ placeholder="https://www.youtube.com"
  class="form-control" required name="ResumeURL" ngModel #ResumeURL="ngModel">
              <strong class="text-danger" *ngIf="ResumeURL.touched &&ResumeURL.hasError('required')">
               This field are mandatory
